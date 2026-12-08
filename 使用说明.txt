@@ -1,0 +1,35 @@
+Kindle DX MessageBoard — Kindle DX Graphite 休眠封面留言板
+
+请在完整解压的项目文件夹中使用，不能只复制一个 EXE。
+首次使用先看 docs/BEGINNER_GUIDE.zh-CN.md，完成 USBNetwork、Python 环境和可信主机公钥配置。
+只用留言板无需安装虚拟显示驱动、TightVNC、PowerShell 7 或 Kindle VNC 客户端。
+
+一、日常使用：KindleMessageBoard.exe
+1. 唤醒 Kindle，接上 USB 数据线，保持 USB 网络模式。
+2. 双击 KindleMessageBoard.exe，直接进入留言编辑窗口。
+3. 选择行数、字体、字号和方向，在一个多行文本框里编辑或粘贴文字，每行一条。
+4. 点击“预览”，再点“发送到 Kindle”，等待完成提示。
+5. 成功后可以关闭程序、拔线，文字保留在 Kindle 的休眠封面。
+
+支持 Ctrl+A 全选、Ctrl+C 复制、Ctrl+V 粘贴整段内容，Enter 换行。
+可选 1–30 行、本机字体和 12–120 px 正文字号，默认十行、微软雅黑。
+可选纵向或横向，默认纵向；横向预览为 1200×824，发送后把 Kindle 顺时针转 90° 阅读。
+“自动缩小字号”默认开启，按行宽和行高适配；关闭后按指定字号显示，放不下时需调整。
+超过所选行数会保留全部文字，增加行数或调整内容后再预览和发送。
+编辑自动保存在本机 runtime/messageboard-draft.txt，排版保存在 runtime/messageboard-layout.json。
+“恢复原休眠封面”可以撤销留言板；关闭窗口只保存草稿并退出。
+Kindle 完整重启会恢复原封面，需要重新发送；普通休眠和拔线可保留。
+
+二、重启后恢复 USB 网络
+Kindle 重启后若变为存储盘：安全弹出并拔线，按 Home，直接用实体键盘唤出搜索栏。
+逐条输入并提交：
+;debugOn
+`usbNetwork
+;debugOff
+然后重新插线。第二条以反引号开头；命令区分大小写。
+这是一条切换命令，已经处于 USB 网络模式时不要反复执行。
+
+三、保存与更新
+升级前关闭程序并备份旧项目文件夹，将新版内容覆盖到原目录。
+保留整个 runtime、.venv 和 kindle-display.local.json。
+特别保留 messageboard-draft.txt、messageboard-layout.json、messageboard-state.json 和 kindle_known_hosts。
