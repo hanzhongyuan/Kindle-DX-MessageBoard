@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faf8f5"/>
+      <stop offset="100%" stop-color="#efeae2"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#1c1917" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <text x="60" y="68" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#1c1917">Kindle DX MessageBoard</text>
+  <text x="60" y="102" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="16" fill="#57534e">Desktop E-Ink Sleep-Screen Message &amp; Todo Board · 1–30 Rows · Custom Font · Unplug &amp; Keep</text>
+
+  <!-- Desktop Editor App -->
+  <g filter="url(#shadow)">
+    <rect x="60" y="140" width="540" height="400" rx="12" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.5"/>
+    <rect x="60" y="140" width="540" height="40" rx="12" fill="#f5f5f4"/>
+    <text x="82" y="166" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" font-weight="600" fill="#1c1917">KindleMessageBoard.exe — 休眠留言板</text>
+    <!-- Toolbar -->
+    <rect x="82" y="196" width="84" height="28" rx="6" fill="#f5f5f4" stroke="#d6d3d1"/>
+    <text x="124" y="215" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="12" fill="#44403c">10 行</text>
+    <rect x="178" y="196" width="130" height="28" rx="6" fill="#f5f5f4" stroke="#d6d3d1"/>
+    <text x="243" y="215" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="12" fill="#44403c">Microsoft YaHei</text>
+    <rect x="320" y="196" width="80" height="28" rx="6" fill="#f5f5f4" stroke="#d6d3d1"/>
+    <text x="360" y="215" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="12" fill="#44403c">42 px</text>
+    <rect x="412" y="196" width="76" height="28" rx="6" fill="#f5f5f4" stroke="#d6d3d1"/>
+    <text x="450" y="215" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="12" fill="#44403c">纵向</text>
+    <!-- Editor Box -->
+    <rect x="82" y="240" width="496" height="220" rx="8" fill="#fafaf9" stroke="#d6d3d1"/>
+    <text x="100" y="274" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="15" fill="#1c1917">01  完成周报与代码评审</text>
+    <text x="100" y="308" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="15" fill="#1c1917">02  下午 3:00 产品需求对齐会</text>
+    <text x="100" y="342" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="15" fill="#1c1917">03  阅读《深入理解计算机系统》第 3 章</text>
+    <text x="100" y="376" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="15" fill="#1c1917">04  下班顺路取快递</text>
+    <text x="100" y="424" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="12" fill="#78716c">草稿自动保存至 runtime/messageboard-draft.txt</text>
+    <!-- Buttons -->
+    <rect x="82" y="480" width="110" height="38" rx="8" fill="#e7e5e4"/>
+    <text x="137" y="504" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" font-weight="600" fill="#1c1917">预览</text>
+    <rect x="206" y="480" width="150" height="38" rx="8" fill="#0f766e"/>
+    <text x="281" y="504" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" font-weight="600" fill="#ffffff">发送到 Kindle</text>
+    <rect x="370" y="480" width="146" height="38" rx="8" fill="#f5f5f4" stroke="#d6d3d1"/>
+    <text x="443" y="504" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#44403c">恢复原休眠封面</text>
+  </g>
+
+  <!-- Arrow -->
+  <g>
+    <line x1="622" y1="340" x2="764" y2="340" stroke="#0f766e" stroke-width="3.5" stroke-dasharray="8 6"/>
+    <polygon points="764,332 782,340 764,348" fill="#0f766e"/>
+    <rect x="634" y="304" width="122" height="26" rx="13" fill="#0f766e"/>
+    <text x="695" y="321" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600" fill="#ffffff">USB Send &amp; Unplug</text>
+  </g>
+
+  <!-- Kindle DX Upright -->
+  <g filter="url(#shadow)">
+    <rect x="802" y="116" width="320" height="456" rx="20" fill="#3f434a" stroke="#272a30" stroke-width="3"/>
+    <rect x="826" y="142" width="272" height="328" rx="4" fill="#f7f7f4" stroke="#cbd5e1" stroke-width="2"/>
+    <text x="844" y="176" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="20" font-weight="700" fill="#111827">留言板</text>
+    <line x1="844" y1="188" x2="1080" y2="188" stroke="#111827" stroke-width="1.8"/>
+    <text x="844" y="220" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#6b7280">01</text>
+    <text x="872" y="220" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#111827">完成周报与代码评审</text>
+    <line x1="872" y1="232" x2="1080" y2="232" stroke="#d1d5db"/>
+    <text x="844" y="260" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#6b7280">02</text>
+    <text x="872" y="260" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#111827">下午 3:00 产品需求对齐会</text>
+    <line x1="872" y1="272" x2="1080" y2="272" stroke="#d1d5db"/>
+    <text x="844" y="300" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#6b7280">03</text>
+    <text x="872" y="300" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#111827">阅读《深入理解计算机系统》</text>
+    <line x1="872" y1="312" x2="1080" y2="312" stroke="#d1d5db"/>
+    <text x="844" y="340" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="13" fill="#6b7280">04</text>
+    <text x="872" y="340" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="14" fill="#111827">下班顺路取快递</text>
+    <line x1="872" y1="352" x2="1080" y2="352" stroke="#d1d5db"/>
+    <text x="844" y="454" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="11" fill="#6b7280">更新于 2026-12-08 23:20 · 拔线常驻休眠封面</text>
+    <rect x="834" y="486" width="212" height="66" rx="6" fill="#2d3137"/>
+    <circle cx="1078" cy="519" r="16" fill="#2d3137" stroke="#525866" stroke-width="2"/>
+    <text x="940" y="524" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#9ca3af">KINDLE DX GRAPHITE</text>
+  </g>
+</svg>

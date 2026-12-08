@@ -2,9 +2,11 @@
 
 **English** | [简体中文](README.md)
 
-[![Version](https://img.shields.io/badge/version-v1.0.1-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v1.0.2-blue.svg)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%2011%20x64-lightgrey.svg)](#requirements--scope)
+
+![Kindle-DX-MessageBoard Preview](assets/preview.svg)
 
 Turn a **Kindle DX Graphite (B009 / firmware 2.5.8)** into a clean desktop **e-ink sleep-screen message board / todo board**. Compose and preview notes on Windows, send them over USBNetwork, then unplug — your notes stay crisp on the e-ink sleep screen with zero battery drain.
 
